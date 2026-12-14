@@ -33,7 +33,7 @@ Cílem ročníkového projektu bylo navrhnout a zrealizovat kompletní nástěnn
 
 ## 3. Schéma zapojení a rozpis vodičů
 
-![Schéma zapojení elektroinstalace](schemata/schema_zapojeni.png)
+![Schéma zapojení elektroinstalace](schema_zapojeni.png)
 
 ### Tabulka zapojení jednotlivých větví
 
@@ -87,22 +87,22 @@ Cílem ročníkového projektu bylo navrhnout a zrealizovat kompletní nástěnn
 ### Fotodokumentace z realizace
 
 * **Prostup podlahou v chráničkách a napojení do drátěného žlabu:**
-  ![Prostup podlahou a kabelový žlab](foto/01_prostup_zlab.png)
+  ![Prostup podlahou a kabelový žlab](01_prostup_zlab.png)
 
 * **Přechod vedení z žlabu do elektroinstalační lišty na trámu:**
-  ![Přechod do lišty na trámu](foto/02_listy_tram.png)
+  ![Přechod do lišty na trámu](02_listy_tram.png)
 
 * **Nástěnná odbočná krabice na trámu (rozbočení WAGO svorkami):**
-  ![Odbočná krabice](foto/03_odbocna_krabice.png)
+  ![Odbočná krabice](03_odbocna_krabice.png)
 
 * **Umístění vypínače, dvojzásuvky a lištování kolem zábradlí:**
-  ![Vypínač a dvojzásuvka](foto/04_vypinac_zasuvka.png)
+  ![Vypínač a dvojzásuvka](04_vypinac_zasuvka.png)
 
 * **Detail vnitřního zapojení dvojzásuvky s nalisovanými dutinkami:**
-  ![Vnitřní zapojení dvojzásuvky](foto/05_zapojeni_dvojzasuvky.png)
+  ![Vnitřní zapojení dvojzásuvky](05_zapojeni_dvojzasuvky.png)
 
 * **Finální stav – obě lineární LED svítidla v provozu:**
-  ![Funkční LED svítidla](foto/06_svitici_svitidla.png)
+  ![Funkční LED svítidla](06_svitici_svitidla.png)
 
 ### Video ukázka instalace a funkčnosti
 
