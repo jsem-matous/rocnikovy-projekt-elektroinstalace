@@ -95,8 +95,11 @@ Cílem ročníkového projektu bylo navrhnout a zrealizovat kompletní nástěnn
 * **Nástěnná odbočná krabice na trámu (rozbočení WAGO svorkami):**
   ![Odbočná krabice](03_odbocna_krabice.png)
 
-* **Umístění vypínače, dvojzásuvky a lištování kolem zábradlí:**
-  ![Vypínač a dvojzásuvka](04_vypinac_zasuvka.png)
+* **Detail osazení nástěnného vypínače:**
+  ![Detail vypínače](vypinac_detail.png)
+
+* **Detail osazení nástěnné dvojzásuvky:**
+  ![Detail dvojzásuvky](zasuvka_detail.png)
 
 * **Detail vnitřního zapojení dvojzásuvky s nalisovanými dutinkami:**
   ![Vnitřní zapojení dvojzásuvky](05_zapojeni_dvojzasuvky.png)
