@@ -109,7 +109,7 @@ Cílem ročníkového projektu bylo navrhnout a zrealizovat kompletní nástěnn
 
 ### Video ukázka instalace a funkčnosti
 
-* **Odkaz na video:** `[Vlož odkaz na YouTube / SharePoint / Teams]`
+* **Odkaz na video:** `https://youtube.com/shorts/Os412rk03c0?feature=share`
 * **Průběh záznamu:**
   * `0:00 – 0:03`: Ukázka prostupu chrániček podlahou, stoupacího drátěného žlabu a přechodu do PVC lišt na trámu.
   * `0:04 – 0:06`: Pohled na nástěnnou odbočnou krabici a rozvodnou lištu podél krovu.
