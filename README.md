@@ -2,7 +2,7 @@
 
 | Parametr | Údaj |
 | :--- | :--- |
-| **Řešitel projektu** | Samostatná práce Kunc Matouš |
+| **Řešitel projektu** | Samostatná práce Kunc Matouš S3E |
 | **Obor** | Elektrotechnika |
 | **Školní rok** | 2026/2027 |
 | **Stav projektu** | Dokončeno a uvedeno do provozu |
